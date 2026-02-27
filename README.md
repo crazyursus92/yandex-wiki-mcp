@@ -45,7 +45,7 @@ cp .env.example .env
 
 | Переменная | Описание |
 |-----------|----------|
-| `YANDEX_WIKI_TOKEN` | OAuth-токен ([получить токен](https://oauth.yandex.ru/authorize?response_type=token&client_id=4e3be0b101cd4fcdb263141ff8e54565)) |
+| `YANDEX_WIKI_TOKEN` | OAuth-токен 
 | `YANDEX_WIKI_IAM_TOKEN` | IAM-токен (только для Yandex Cloud) |
 | `YANDEX_WIKI_ORG_ID` | ID организации Yandex 360 for Business |
 | `YANDEX_WIKI_CLOUD_ORG_ID` | ID организации Yandex Cloud |
